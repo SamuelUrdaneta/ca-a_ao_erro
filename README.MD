@@ -1,0 +1,1 @@
+1. falta de ";" nas lonhas 11, 58 e 68
